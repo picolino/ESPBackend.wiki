@@ -1,1 +1,1 @@
-    © Danila Chervonny
+© Danila Chervonny
